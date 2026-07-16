@@ -1,0 +1,45 @@
+name: gem_app
+description: A regenerated Flutter project.
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_maps_flutter: ^2.12.2
+  cloud_firestore: ^5.6.8
+  firebase_storage: ^12.4.6
+  geolocator: ^14.0.2 
+  geocoding: ^4.0.0
+
+  cupertino_icons: ^1.0.2
+  firebase_core: ^3.13.1
+  firebase_auth: ^5.5.4
+  shared_preferences: ^2.5.3
+  image_picker: ^1.1.2
+  path_provider: ^2.1.5
+  flutterfire_cli: ^1.2.0
+  firebase_analytics: ^11.4.6
+  url_launcher: ^6.2.5   # o l'ultima versione disponibile
+  timeago: ^3.2.2
+  share_plus: ^11.0.0
+  provider: ^6.1.3
+  rxdart : ^0.27.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.png"
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/default_profile.png

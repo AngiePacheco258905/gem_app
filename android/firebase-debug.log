@@ -1,0 +1,66 @@
+[debug] [2025-06-05T10:28:46.406Z] ----------------------------------------------------------------------
+[debug] [2025-06-05T10:28:46.412Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js -P gem_app
+[debug] [2025-06-05T10:28:46.412Z] CLI Version:   14.0.1
+[debug] [2025-06-05T10:28:46.413Z] Platform:      win32
+[debug] [2025-06-05T10:28:46.413Z] Node Version:  v22.14.0
+[debug] [2025-06-05T10:28:46.413Z] Time:          Thu Jun 05 2025 12:28:46 GMT+0200 (Ora legale dell’Europa centrale)
+[debug] [2025-06-05T10:28:46.414Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-06-05T10:28:46.421Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-06-05T10:28:46.536Z] TypeError: Cannot read properties of undefined (reading '0')
+    at Command.<anonymous> (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\lib\index.js:58:21)
+    at Command.listener [as _actionHandler] (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:413:31)
+    at Command._parseCommand (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:914:14)
+    at Command.parse (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:717:10)
+    at Object.<anonymous> (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js:133:26)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-06-05T10:29:23.296Z] ----------------------------------------------------------------------
+[debug] [2025-06-05T10:29:23.299Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js -P gem-project-56903
+[debug] [2025-06-05T10:29:23.300Z] CLI Version:   14.0.1
+[debug] [2025-06-05T10:29:23.300Z] Platform:      win32
+[debug] [2025-06-05T10:29:23.300Z] Node Version:  v22.14.0
+[debug] [2025-06-05T10:29:23.300Z] Time:          Thu Jun 05 2025 12:29:23 GMT+0200 (Ora legale dell’Europa centrale)
+[debug] [2025-06-05T10:29:23.301Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-06-05T10:29:23.305Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-06-05T10:29:23.365Z] TypeError: Cannot read properties of undefined (reading '0')
+    at Command.<anonymous> (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\lib\index.js:58:21)
+    at Command.listener [as _actionHandler] (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:413:31)
+    at Command._parseCommand (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:914:14)
+    at Command.parse (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:717:10)
+    at Object.<anonymous> (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js:133:26)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+[error] 
+[error] Error: An unexpected error has occurred.
+[debug] [2025-06-05T10:29:45.563Z] ----------------------------------------------------------------------
+[debug] [2025-06-05T10:29:45.572Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js -P gem-project-56903
+[debug] [2025-06-05T10:29:45.573Z] CLI Version:   14.0.1
+[debug] [2025-06-05T10:29:45.573Z] Platform:      win32
+[debug] [2025-06-05T10:29:45.573Z] Node Version:  v22.14.0
+[debug] [2025-06-05T10:29:45.574Z] Time:          Thu Jun 05 2025 12:29:45 GMT+0200 (Ora legale dell’Europa centrale)
+[debug] [2025-06-05T10:29:45.575Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-06-05T10:29:45.585Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-06-05T10:29:45.687Z] TypeError: Cannot read properties of undefined (reading '0')
+    at Command.<anonymous> (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\lib\index.js:58:21)
+    at Command.listener [as _actionHandler] (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:413:31)
+    at Command._parseCommand (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:914:14)
+    at Command.parse (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\commander\index.js:717:10)
+    at Object.<anonymous> (C:\Users\ACER\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js:133:26)
+    at Module._compile (node:internal/modules/cjs/loader:1554:14)
+    at Object..js (node:internal/modules/cjs/loader:1706:10)
+    at Module.load (node:internal/modules/cjs/loader:1289:32)
+    at Function._load (node:internal/modules/cjs/loader:1108:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+[error] 
+[error] Error: An unexpected error has occurred.

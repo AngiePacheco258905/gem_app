@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1083501647739",
+    "firebase_url": "https://gem-project-56903-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "gem-project-56903",
+    "storage_bucket": "gem-project-56903.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083501647739:android:95f08dc2dc16595b640fde",
+        "android_client_info": {
+          "package_name": "com.example.gem_app_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3LtJreRJ0L9Mkf7ZTvnXMYweh417oYbU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
